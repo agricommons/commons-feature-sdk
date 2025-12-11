@@ -1,0 +1,12 @@
+# Normalize line endings
+* text=auto
+
+# Ensure PHP is detected properly
+*.php linguist-language=PHP
+
+# Exclude repo-only files from release builds
+/.gitattributes export-ignore
+/.gitignore    export-ignore
+/README.md     export-ignore
+/LICENSE       export-ignore
+

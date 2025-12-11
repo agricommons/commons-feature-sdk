@@ -1,0 +1,35 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor swap/temp files
+*.swp
+*.swo
+*~
+
+# Composer (if you later adopt it)
+vendor/
+composer.lock
+
+# Node (if you add tooling later)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Test output
+coverage/
+.phpunit.result.cache
+
+# Logs
+*.log
+
+# WordPress plugin packaging
+*.zip
+
+# IDE metadata
+.idea/
+.vscode/
+
+# Local PHPStorm / project files
+*.iml
+
